@@ -1,0 +1,35 @@
+AZHAGUDURAI
+Email: sazhagu211@gmail.com
+LinkedIn: https://linkedin.com/in/azhaguduraisenthil
+
+Career Objective:
+Motivated fresher seeking an opportunity to build a career in the IT industry.
+
+Qualification:
+- BE - Mechanical Engineering
+- Nelliandavar Institute Of Technology
+- 2024
+
+Skills:
+- HTML
+- CSS
+- JavaScript
+- GitHub
+- Netlify
+- Responsive Design
+
+Project:
+- Azhagudurai Portfolio
+  Responsive personal portfolio website with animation, theme toggle, and mobile-friendly design.
+
+Certifications:
+- Web Development - Inmakes Learning Hub
+- Java Programming - Inmakes Learning Hub
+- Frontend Development - Coursera Academy
+- Basic & Advanced MySQL - Coursera Academy
+- Group Discussion - TCS iON
+- DataPlus Overview Course - TCS MasterCraft Academy
+- Legacy Application Modernization Course - TCS MasterCraft Academy
+
+Note:
+Replace the GitHub button link in index.html with your real GitHub profile URL.
